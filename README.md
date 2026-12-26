@@ -65,3 +65,5 @@ python main.py
 ## Want to help?
 
 Each method is one short file in [`algorithms`](algorithms). [Open an issue](https://github.com/dejesusbg/bioinspired-tsp/issues) if you find a mistake, or a shorter route.
+
+[MIT license](LICENSE)
